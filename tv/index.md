@@ -11,6 +11,7 @@ voflix地址：[www.voflix.com](https://www.voflix.com/)
 
 
 ----------
-
+https://sunkus.github.io/sclt.m3u
+https://sunkus.github.io/sclt2609.m3u
 
 

@@ -45,14 +45,6 @@ http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228133/index.m3u8
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228131/index.m3u8
 #EXTINF:-1 tvg-id="20" tvg-name="CGTN" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/cgtn.png" group-title="央视",CGTN英语
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221228075/index.m3u8
-#EXTINF:-1 tvg-id="6246" tvg-name="CHC家庭电影" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/CHC2.jpg" group-title="地方",CHC家庭影院高清
-http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227986/index.m3u8
-#EXTINF:-1 tvg-id="6245" tvg-name="CHC动作电影" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/CHC1.jpg" group-title="地方",CHC动作电影高清
-http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227984/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="地方",CHC高清影院高清
-http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227981/index.m3u8
-#EXTINF:-1 tvg-id="2025" tvg-name="金鹰纪实" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jinyingjishi.png" group-title="地方",金鹰纪实
-http://sc.rrs.169ol.com/PLTV/88888888/224/3221227371/index.m3u8
 #EXTINF:-1 tvg-id="56" tvg-name="四川卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/sichuan.png" group-title="四川",SCTV-1 四川卫视
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227417/index.m3u8
 #EXTINF:-1 tvg-id="2054" tvg-name="SCTV2" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/sctv2.png" group-title="四川",SCTV-2 经济
@@ -63,7 +55,7 @@ http://sc.rrs.169ol.com/PLTV/88888888/224/3221227413/index.m3u8
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227411/index.m3u8
 #EXTINF:-1 tvg-id="2057" tvg-name="SCTV5" tvg-logo="http://epg.51zmt.top:8000/tb1/sheng/sctv5.png" group-title="四川",SCTV-5 影视文艺
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227409/index.m3u8
-#EXTINF:-1 tvg-id="2058" tvg-name="noepg" tvg-logo="" group-title="四川地方",SCTV-6高清
+#EXTINF:-1 tvg-id="2058" tvg-name="noepg" tvg-logo="" group-title="四川",SCTV-6高清
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227407/index.m3u8
 #EXTINF:-1 tvg-id="2059" tvg-name="" tvg-logo="" group-title="四川",SCTV-7 妇女儿童频道
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227405/index.m3u8
@@ -135,16 +127,20 @@ http://sc.rrs.169ol.com/PLTV/88888888/224/3221227939/index.m3u8
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227935/index.m3u8
 #EXTINF:-1 tvg-id="42" tvg-name="甘肃卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/gansu.png" group-title="卫视",甘肃卫视
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227937/index.m3u8
-#EXTINF:-1 tvg-id="1994" tvg-name="中国交通频道" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/zgjt.png" group-title="上海",中国交通
-http://sc.rrs.169ol.com/PLTV/88888888/224/3221227499/index.m3u8
 #EXTINF:-1 tvg-id="58" tvg-name="云南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/yunnan.png" group-title="卫视",云南卫视
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227133/index.m3u8
-#EXTINF:-1 tvg-id="70" tvg-name="康巴卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/kangba.png" group-title="四川地方",康巴卫视高清
+#EXTINF:-1 tvg-id="70" tvg-name="康巴卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/kangba.png" group-title="四川",康巴卫视高清
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227629/index.m3u8
 #EXTINF:-1 tvg-id="58" tvg-name="云南卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/yunnan.png" group-title="卫视",云南卫视高清
 http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227962/index.m3u8
-#EXTINF:-1 tvg-id="6573" tvg-name="汽摩" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/CCTVPAYFEE22.jpg" group-title="地方",汽摩频道
-http://sc.rrs.169ol.com/PLTV/88888888/224/3221227968/index.m3u8
+#EXTINF:-1 tvg-id="6246" tvg-name="CHC家庭电影" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/CHC2.jpg" group-title="地方",CHC家庭影院高清
+http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227986/index.m3u8
+#EXTINF:-1 tvg-id="6245" tvg-name="CHC动作电影" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/CHC1.jpg" group-title="地方",CHC动作电影高清
+http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227984/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="地方",CHC高清影院高清
+http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227981/index.m3u8
+#EXTINF:-1 tvg-id="2025" tvg-name="金鹰纪实" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jinyingjishi.png" group-title="地方",金鹰纪实
+http://sc.rrs.169ol.com/PLTV/88888888/224/3221227371/index.m3u8
 #EXTINF:-1 tvg-id="73" tvg-name="中国教育1台" tvg-logo="http://epg.51zmt.top:8000/tb1/qt/中国教育1台.png" group-title="地方",CETV1
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227339/index.m3u8
 #EXTINF:-1 tvg-id="73" tvg-name="noepg" tvg-logo="" group-title="地方",CETV-2
@@ -201,8 +197,6 @@ http://sc.rrs.169ol.com/PLTV/88888888/224/3221227189/index.m3u8
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227945/index.m3u8
 #EXTINF:-1 tvg-id="63" tvg-name="延边卫视" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/YANBIAN1.png" group-title="卫视",延边卫视
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227961/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="其他",麻辣体育
-http://sc.rrs.169ol.com/PLTV/88888888/224/3221227811/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="其他",攀枝花新闻综合
 http://sc.rrs.169ol.com/PLTV/88888888/224/3221227527/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="其他",泸州新闻综合
